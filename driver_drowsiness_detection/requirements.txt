@@ -1,0 +1,7 @@
+opencv-python
+mediapipe>=0.10.0
+numpy
+pygame
+tensorflow>=2.13.0
+cvlib
+# Note: TensorFlow 2.13+ is required for Python 3.12 compatibility
